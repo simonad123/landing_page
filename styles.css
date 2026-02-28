@@ -1,0 +1,173 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 200px;
+    background-color: #1F2937;
+    
+}
+.header-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.header-links p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.logo{
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: bold;
+}
+
+.hero{
+    background-color: #1F2937;
+    padding: 100px 200px;
+    display: flex;
+    gap: 150px;
+}
+
+h1{
+    color: #F9FAF8;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+.main{
+    flex:1;
+}
+.main p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button{
+    color: white;
+    background-color: #3882F6;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    box-sizing: border-box;
+    padding: 10px 25px;
+    border: none;
+}
+
+.hero-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: grey;
+    flex: 1;
+}
+
+.gallery{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 114px;
+}
+
+.gallery-header{
+    display: flex;
+    width: 100%;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+}
+
+.pictures{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.img{
+    border: 3px solid #3882F6;
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+}
+
+.block{
+    width: 150px;
+    text-align: center;
+}
+
+.blog{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #E5E7EB;
+    padding: 100px 600px;
+    justify-content: flex-end;
+}
+
+.quote{
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+    font-weight: 100;
+}
+
+.thor{
+    margin: 0;
+    padding-right: 40px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cta{
+    display: flex;
+    background-color: #3882F6;
+    align-items: center;
+    justify-content: space-between;
+    margin: 100px 200px;
+    padding: 50px 150px;
+    color: white;
+    border-radius: 10px;
+}
+
+.cta p{
+    margin: 0;
+    font-size: 20px;
+}
+
+h3{
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.signup{
+    width: 170px;
+    height: 65px;
+    font-size: 25px;
+    border: white 3px solid;
+}
+
+.text{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 20px 0;
+}
